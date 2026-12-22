@@ -1,0 +1,17 @@
+
+# Backups
+**/backup_*/
+
+# Bancos locais
+*.sqlite
+*.sqlite3
+*.db
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Temporarios
+.DS_Store
+Thumbs.db
